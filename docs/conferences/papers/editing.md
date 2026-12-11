@@ -4,7 +4,7 @@
 
 This short video explains the Editing process in Indico:
 
-<iframe width="576" height="360" frameborder="0" src="https://cds.cern.ch/video/2728257?showTitle=true" allowfullscreen></iframe>
+<iframe width="576" height="360" frameborder="0" src="https://videos.cern.ch/record/3004348/embed" allowfullscreen></iframe>
 
 Just like the Peer Reviewing module, the Editing module provides a paper workflow whereby authors submit papers which are subsequently reviewed and/or corrected.
 Specifically, the module allows you to
@@ -76,7 +76,7 @@ You will see this settings page:
 
 The subtitle tells you what editable type you are currently editing. In this case, we are editing settings for papers.
 
-In the following sections, we explain the various settings found on this page. 
+In the following sections, we explain the various settings found on this page.
 
 #### Managing file types
 

@@ -2,7 +2,7 @@
 
 This short video guides you step-by-step to define your Indico Conference programme:
 
-<iframe width="576" height="360" frameborder="0" src="https://cds.cern.ch/video/2275411?showTitle=true" allowfullscreen></iframe>
+<iframe width="576" height="360" frameborder="0" src="https://videos.cern.ch/record/3007937/embed" allowfullscreen></iframe>
 
 These steps in detail:
 Enter the event **management** interface by clicking at the pencil at the top of the display view page.

@@ -2,7 +2,7 @@
 
 This short video is a tutorial on how to define Registration forms in Indico:
 
-<iframe width="576" height="360" frameborder="0" src="https://cds.cern.ch/video/2275648?showTitle=true" allowfullscreen></iframe>
+<iframe width="576" height="360" frameborder="0" src="https://videos.cern.ch/record/3008122/embed" allowfullscreen></iframe>
 
 These steps in detail:
 

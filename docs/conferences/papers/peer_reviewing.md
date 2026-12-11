@@ -4,7 +4,7 @@
 
 This short video explains the Peer Review process and the reviewer's and judge's role in Indico:
 
-<iframe width="576" height="360" frameborder="0" src="https://cds.cern.ch/video/2728255?showTitle=true" allowfullscreen></iframe>
+<iframe width="576" height="360" frameborder="0" src="https://videos.cern.ch/record/3004347/embed" allowfullscreen></iframe>
 
 The Peer Reviewing module allows you to
 
@@ -246,7 +246,7 @@ You can see the papers in the _Reviewing area_ of the event under _Papers to rev
 
 You may be requested to leave a content review, a layout review, or both. The exact definition of these will depend on the specific event and the organizers, but in general, a content review is concerned with the text and its correctness and completeness while a layout review judges the style and appearance of the paper and whether it complies with the guidelines of the given conference.
 
-To review a paper, first select one paper from the list of papers to open the paper timeline. At the top of timeline page, 
+To review a paper, first select one paper from the list of papers to open the paper timeline. At the top of timeline page,
 you can download the latest version of the submitted paper. Once you have read the paper and are ready to add a review, click on _Review_.
 
 ![](../../assets/papers/peer_reviewing/make_a_review.png)

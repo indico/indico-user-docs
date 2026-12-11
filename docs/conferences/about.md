@@ -5,7 +5,7 @@ participants' Registration/Application to the event, e-payment facilities and pu
 
 The following video explains how to create a Conference in Indico and define its different components.
 
-<iframe width="576" height="360" frameborder="0" src="https://cds.cern.ch/video/2264870?showTitle=true" allowfullscreen></iframe>
+<iframe width="576" height="360" frameborder="0" src="https://videos.cern.ch/record/3001784/embed" allowfullscreen></iframe>
 
 
 As a conference organiser, i.e. event manager, make sure that you are on the Indico page and that you are logged in.
