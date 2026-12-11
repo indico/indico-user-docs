@@ -4,7 +4,7 @@ The CERN Webcast Service opens CERN lectures, meetings and seminars to universit
 
 This short video guides you through Webcast/Recording booking via Indico.
 
-<iframe width="576" height="360" frameborder="0" src="https://cds.cern.ch/video/2276014?showTitle=true" allowfullscreen></iframe>
+<iframe width="576" height="360" frameborder="0" src="https://videos.cern.ch/record/3018451/embed" allowfullscreen></iframe>
 
 Here is the process in more detail:
 
