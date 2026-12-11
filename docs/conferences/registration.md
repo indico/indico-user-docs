@@ -2,7 +2,7 @@
 
 This short video explains how you can register/apply and pay for your participation in a Conference using Indico:
 
-<iframe width="576" height="360" frameborder="0" src="https://cds.cern.ch/video/2275654?showTitle=true" allowfullscreen></iframe>
+<iframe width="576" height="360" frameborder="0" src="https://videos.cern.ch/record/3008126/embed" allowfullscreen></iframe>
 
 Follow these steps in detail here:
 

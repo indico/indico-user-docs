@@ -17,9 +17,4 @@ This section is a **tutorial** and will go through the features of the room book
 
 Alternatively, we have a less detailed yet easier to follow **walkthrough video** you can watch:
 
-<iframe width="576"
-        height="360"
-        frameborder="0"
-        src="https://cds.cern.ch/video/2678298?showTitle=true"
-        allowfullscreen>
-</iframe>
+<iframe width="576" height="360" frameborder="0" src="https://videos.cern.ch/record/3014212/embed" allowfullscreen></iframe>

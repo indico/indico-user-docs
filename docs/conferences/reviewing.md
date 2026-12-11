@@ -2,7 +2,7 @@
 
 This short video explains the Abstract Review process and the Judge's role in Indico:
 
-<iframe width="576" height="360" frameborder="0" src="https://cds.cern.ch/video/2275653?showTitle=true" allowfullscreen></iframe>
+<iframe width="576" height="360" frameborder="0" src="https://videos.cern.ch/record/3013108/embed" allowfullscreen></iframe>
 
 Read about this process in detail below.
 
